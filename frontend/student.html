@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorMatch — Find Your Perfect Tutor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <nav class="navbar">
+    <a href="index.html" class="logo">Tutor<span>Match</span></a>
+    <a href="index.html" class="nav-badge">Student Portal</a>
+  </nav>
+ 
+  <header class="hero">
+    <div class="hero-eyebrow">FIND · LEARN · GROW</div>
+    <h1>Connect with the Right<br>Tutor for You</h1>
+    <p>Enter your subject and city to instantly find qualified tutors available near you.</p>
+ 
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">50<span class="accent">+</span></div>
+        <div class="stat-label">Tutors</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">10<span class="accent">+</span></div>
+        <div class="stat-label">Subjects</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5<span class="accent">★</span></div>
+        <div class="stat-label">Avg Rating</div>
+      </div>
+    </div>
+  </header>
+ 
+  <main class="main-wrap">
+    <div class="layout-grid">
+ 
+      <div class="form-card">
+        <div class="form-card-header">
+          <span class="icon">🎓</span>
+          <div>
+            <strong>Student Login</strong>
+            <span>Fill in your details to find tutors</span>
+          </div>
+        </div>
+        <div class="form-card-body">
+ 
+          <div class="field">
+            <label for="sname">Your Name</label>
+            <input type="text" id="sname" placeholder="e.g. Preeti">
+          </div>
+ 
+          <div class="field">
+            <label for="sphone">Phone Number</label>
+            <input type="tel" id="sphone" placeholder="e.g. 9876543210">
+          </div>
+ 
+          <div class="field">
+            <label for="saddress">Your City</label>
+            <input type="text" id="saddress" placeholder="e.g. Hoshiarpur">
+          </div>
+ 
+          <div class="field">
+            <label for="scity">Preferred City for Tutor</label>
+            <input type="text" id="scity" placeholder="e.g. Hoshiarpur">
+          </div>
+ 
+          <div class="field">
+            <label for="ssubject">Subject</label>
+            <select id="ssubject">
+              <option value="">— Select Subject —</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="Physics">Physics</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Biology">Biology</option>
+              <option value="English">English</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Hindi">Hindi</option>
+              <option value="Social Science">Social Science</option>
+              <option value="Accountancy">Accountancy</option>
+              <option value="Economics">Economics</option>
+            </select>
+          </div>
+ 
+          <button class="btn btn-primary" onclick="findTutor()">Find Tutor →</button>
+ 
+          <a href="index.html" class="btn-ghost-link">⬅ Back to Home</a>
+        </div>
+      </div>
+ 
+      <div class="results-panel">
+        <div class="results-header">
+          <h2>Available Tutors</h2>
+          <span class="found-badge" id="foundBadge">0 found</span>
+        </div>
+ 
+        <div class="results-card" id="result">
+          <div class="empty-state">
+            <div class="emoji-badge">🔍</div>
+            <p>Enter your subject and click <strong>Find Tutor</strong> to see matching tutors.</p>
+          </div>
+        </div>
+      </div>
+ 
+    </div>
+  </main>
+ 
+  <footer class="site-footer">
+    © 2026 TutorMatch · Connecting Students &amp; Tutors across Punjab
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>

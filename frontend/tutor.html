@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TutorMatch — Register as a Tutor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <nav class="navbar">
+    <a href="index.html" class="logo">Tutor<span>Match</span></a>
+    <a href="index.html" class="nav-badge">Tutor Portal</a>
+  </nav>
+ 
+  <header class="hero">
+    <div class="hero-eyebrow">TEACH · INSPIRE · EARN</div>
+    <h1>Become a Tutor<br>Students Can Find</h1>
+    <p>List your name, city, and subject — students searching nearby will see you instantly.</p>
+ 
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">50<span class="accent">+</span></div>
+        <div class="stat-label">Tutors</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">10<span class="accent">+</span></div>
+        <div class="stat-label">Subjects</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5<span class="accent">★</span></div>
+        <div class="stat-label">Avg Rating</div>
+      </div>
+    </div>
+  </header>
+ 
+  <main class="main-wrap">
+    <div class="layout-grid">
+ 
+      <div class="form-card">
+        <div class="form-card-header" style="background: linear-gradient(135deg, var(--gold), var(--gold-dark));">
+          <span class="icon">👩‍🏫</span>
+          <div>
+            <strong>Tutor Registration</strong>
+            <span>Fill in your details to get listed</span>
+          </div>
+        </div>
+        <div class="form-card-body">
+ 
+          <div class="field">
+            <label for="tname">Your Name</label>
+            <input type="text" id="tname" placeholder="e.g. Anjali Kapoor">
+          </div>
+ 
+          <div class="field">
+            <label for="tphone">Phone Number</label>
+            <input type="tel" id="tphone" placeholder="e.g. 9876543210">
+          </div>
+ 
+          <div class="field">
+            <label for="taddress">Address</label>
+            <input type="text" id="taddress" placeholder="House no., street, area">
+          </div>
+ 
+          <div class="field">
+            <label for="tcity">City</label>
+            <input type="text" id="tcity" placeholder="e.g. Hoshiarpur">
+          </div>
+ 
+          <div class="field">
+            <label for="tsubject">Subject</label>
+            <select id="tsubject">
+              <option value="">— Select Subject —</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="Physics">Physics</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Biology">Biology</option>
+              <option value="English">English</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Hindi">Hindi</option>
+              <option value="Social Science">Social Science</option>
+              <option value="Accountancy">Accountancy</option>
+              <option value="Economics">Economics</option>
+            </select>
+          </div>
+ 
+          <button class="btn btn-gold" onclick="registerTutor()">Register as Tutor →</button>
+ 
+          <p id="msg"></p>
+ 
+          <a href="index.html" class="btn-ghost-link">⬅ Back to Home</a>
+        </div>
+      </div>
+ 
+      <div class="results-panel">
+        <div class="results-header">
+          <h2>Why Register?</h2>
+        </div>
+ 
+        <div class="results-card">
+          <div style="display:flex; flex-direction:column; gap:16px; padding:8px 4px;">
+ 
+            <div style="display:flex; gap:14px; align-items:flex-start;">
+              <span class="tutor-avatar" style="background:linear-gradient(135deg, var(--gold), var(--gold-dark));">1</span>
+              <div>
+                <strong style="display:block; font-size:14.5px; margin-bottom:3px;">Get discovered locally</strong>
+                <span style="font-size:13px; color:var(--ink-soft); line-height:1.6;">Students in your city searching your subject will see your profile right away.</span>
+              </div>
+            </div>
+ 
+            <div style="display:flex; gap:14px; align-items:flex-start;">
+              <span class="tutor-avatar" style="background:linear-gradient(135deg, var(--gold), var(--gold-dark));">2</span>
+              <div>
+                <strong style="display:block; font-size:14.5px; margin-bottom:3px;">No fees, no middlemen</strong>
+                <span style="font-size:13px; color:var(--ink-soft); line-height:1.6;">Students contact you directly using the phone number you provide.</span>
+              </div>
+            </div>
+ 
+            <div style="display:flex; gap:14px; align-items:flex-start;">
+              <span class="tutor-avatar" style="background:linear-gradient(135deg, var(--gold), var(--gold-dark));">3</span>
+              <div>
+                <strong style="display:block; font-size:14.5px; margin-bottom:3px;">Takes under a minute</strong>
+                <span style="font-size:13px; color:var(--ink-soft); line-height:1.6;">Just fill the form — you're instantly listed for students to find.</span>
+              </div>
+            </div>
+ 
+          </div>
+        </div>
+      </div>
+ 
+    </div>
+  </main>
+ 
+  <footer class="site-footer">
+    © 2026 TutorMatch · Connecting Students &amp; Tutors across Punjab
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
